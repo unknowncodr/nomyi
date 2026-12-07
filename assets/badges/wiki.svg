@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="40" viewBox="0 0 236 40" role="img" aria-label="Read the wiki on nomyi">
+  <rect x="1" y="1" width="234" height="38" rx="8" fill="#17151e" stroke="#a898ff" stroke-width="2"/>
+  <!-- an open book -->
+  <g transform="translate(11 9)" fill="none" stroke="#a898ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M11 5.2C8.4 3.6 5.2 3 2 3.3v13.5c3.2-.3 6.4.3 9 1.9 2.6-1.6 5.8-2.2 9-1.9V3.3c-3.2-.3-6.4.3-9 1.9z" fill="#a898ff" fill-opacity="0.18"/>
+    <path d="M11 5.2v13.5"/>
+  </g>
+  <text x="41" y="25.5" font-family="Segoe UI, -apple-system, Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#f4f2fa">Read the wiki on <tspan fill="#a898ff" font-weight="700">nomyi</tspan></text>
+</svg>

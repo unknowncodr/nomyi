@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Configuration · Tensura wiki · nomyi</title>
+<meta name="description" content="Configuration options for Magivertex: Tensura.">
+<link rel="canonical" href="https://nomyi.com/wiki/tensura/config/">
+<meta property="og:title" content="Configuration · Tensura wiki · nomyi">
+<meta property="og:description" content="Configuration options for Magivertex: Tensura.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nomyi.com/wiki/tensura/config/">
+<meta property="og:image" content="https://nomyi.com/assets/img/tensura.png">
+<meta name="theme-color" content="#0d0c12" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css?v=c4f1b2de">
+<script src="/assets/site.js?v=5e314770" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header"><div class="inner">
+<a class="wordmark" href="/">nomyi</a>
+<nav class="site-nav" aria-label="Site"><a href="/">Mods</a><a href="/wiki/" aria-current="page">Wiki</a></nav>
+</div></header>
+<main id="content">
+<div class="wrap">
+<div class="wiki-head">
+<a href="/tensura/" class="wiki-project"><img src="/assets/img/tensura.png" alt="" width="40" height="40"><span>Magivertex: Tensura</span></a>
+<span class="wiki-kicker">Wiki</span>
+<h1>Configuration</h1>
+</div>
+<div class="docs">
+<nav class="docs-nav" aria-label="Wiki"><ul><li><a href="/wiki/tensura/">Overview</a></li><li><a href="/wiki/tensura/skills/">Skills</a></li><li><a href="/wiki/tensura/races/">Races</a></li><li><a href="/wiki/tensura/controls/">Controls and commands</a></li><li><a href="/wiki/tensura/config/" aria-current="page">Configuration</a></li></ul></nav>
+<article class="prose">
+
+<p class="lead">Settings live in <code>config/disintegration.json</code>, created on first launch. Edit it and
+restart, or run <code>/disintegrate reload</code>.</p>
+<h2>Gameplay</h2><div class="table-wrap"><table class="stack"><thead><tr><th>Setting</th><th>Default</th><th>What it does</th></tr></thead><tbody><tr><td><code>damage</code></td><td><code>100</code></td><td>Damage inside the pillar at 100% output. Ignores armor. 100 is 50 hearts.</td></tr><tr><td><code>spiritualInstantKill</code></td><td><code>true</code></td><td>Undead, Endermen, Vexes and other spiritual mobs are erased outright.</td></tr><tr><td><code>spiritualMultiplier</code></td><td><code>4</code></td><td>Damage multiplier for spiritual mobs when the line above is off.</td></tr><tr><td><code>range</code></td><td><code>64</code></td><td>How far you can target, in blocks.</td></tr><tr><td><code>chantSeconds</code></td><td><code>6</code></td><td>How long the chant takes.</td></tr><tr><td><code>cooldownSeconds</code></td><td><code>20</code></td><td>Cooldown after a Disintegration.</td></tr><tr><td><code>interruptDamage</code></td><td><code>6</code></td><td>Damage in one hit that breaks a chant.</td></tr><tr><td><code>interruptDistance</code></td><td><code>1.5</code></td><td>How far you can move while chanting.</td></tr></tbody></table></div><h2>Skills and magicules</h2><div class="table-wrap"><table class="stack"><thead><tr><th>Setting</th><th>Default</th><th>What it does</th></tr></thead><tbody><tr><td><code>allSkillsKnown</code></td><td><code>true</code></td><td>Everyone knows every skill. Turn off to hand them out with /skill grant.</td></tr><tr><td><code>defaultRace</code></td><td><code>saint</code></td><td>Race of new players.</td></tr><tr><td><code>magiculeMultiplier</code></td><td><code>1</code></td><td>Multiplies every race&#x27;s magicule pool.</td></tr><tr><td><code>magiculeRegenPercentPerSecond</code></td><td><code>0.5</code></td><td>Share of the pool that comes back each second.</td></tr><tr><td><code>wardSeconds / wardCooldownSeconds</code></td><td><code>12 / 45</code></td><td>Multilayer Barrier: how long it lasts, and its cooldown.</td></tr><tr><td><code>bindRange / bindSeconds / bindCooldownSeconds</code></td><td><code>32 / 10 / 40</code></td><td>Spirit Binding.</td></tr><tr><td><code>despairRadius / despairCasterRange / despairMaxVictims / despairCooldownSeconds</code></td><td><code>16 / 64 / 12 / 120</code></td><td>Despair Time.</td></tr></tbody></table></div><h2>World</h2><div class="table-wrap"><table class="stack"><thead><tr><th>Setting</th><th>Default</th><th>What it does</th></tr></thead><tbody><tr><td><code>worldDamage</code></td><td><code>AUTO</code></td><td>Craters and scorched ground: AUTO (on in singleplayer, off on servers), ON or OFF.</td></tr><tr><td><code>craterRadius / craterDepth</code></td><td><code>5 / 2.6</code></td><td>Multi-Stage crater size.</td></tr><tr><td><code>maxBlastRadius</code></td><td><code>120</code></td><td>Largest Nuclear Flame blast.</td></tr><tr><td><code>blastRadiusMultiplier</code></td><td><code>2</code></td><td>Scales every Nuclear Flame and Gravity Collapse.</td></tr><tr><td><code>maxCraterRadius</code></td><td><code>96</code></td><td>Largest crater a blast leaves.</td></tr><tr><td><code>worldScarMillisPerTick</code></td><td><code>15</code></td><td>Time per server tick spent carving craters. Lower is smoother, higher is faster.</td></tr><tr><td><code>blockGriefing</code></td><td><code>true</code></td><td>Master switch for every block change.</td></tr></tbody></table></div><h2>Visuals</h2><div class="table-wrap"><table class="stack"><thead><tr><th>Setting</th><th>Default</th><th>What it does</th></tr></thead><tbody><tr><td><code>effectIntensity</code></td><td><code>HIGH</code></td><td>LOW, MEDIUM or HIGH. LOW drops bloom and lights for weaker PCs.</td></tr><tr><td><code>flashIntensity</code></td><td><code>1</code></td><td>Strength of the white flash, 0 to 1.</td></tr><tr><td><code>screenShake</code></td><td><code>1</code></td><td>Strength of screen shake, 0 to 1.</td></tr><tr><td><code>chantSubtitles</code></td><td><code>true</code></td><td>Show the chant above the hotbar.</td></tr><tr><td><code>soundVolume</code></td><td><code>1</code></td><td>Volume of spell sounds, 0 to 1.</td></tr></tbody></table></div>
+
+</article>
+</div>
+</div>
+</main>
+<footer class="site-footer"><div class="inner">
+<span>Mods by Unknowncoder</span>
+<span>Not affiliated with Mojang or Microsoft.</span>
+</div></footer>
+</body>
+</html>
